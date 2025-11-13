@@ -1,0 +1,7 @@
+content = """Hello! Welcome to demofile.txt
+This file is for testing purposes.
+Good Luck!"""
+
+f = open('t.txt', 'w')
+f.write(content)
+f.close()

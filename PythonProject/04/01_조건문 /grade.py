@@ -1,0 +1,7 @@
+score = input("score: ")
+if   81 <= int(score) <= 100:   print("grade is A")
+elif 61 <= int(score) <= 100:   print("grade is B")
+elif 41 <= int(score) <=  60:   print("grade is C")
+elif 21 <= int(score) <=  40:   print("grade is D")
+elif 0  <= int(score) <=  20:   print("grade is E")
+else: print("out of range(0 ~ 100)")
